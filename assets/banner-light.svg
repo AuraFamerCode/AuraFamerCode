@@ -1,95 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-label="Kanish Patidar — I build things that state their own error bars">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="310" viewBox="0 0 1200 310" role="img" aria-label="Kanish Patidar — I build things that state their own error bars">
   <defs>
-    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#FCFAF5"/>
-      <stop offset="0.6" stop-color="#F8F5EE"/>
-      <stop offset="1" stop-color="#FBF9F3"/>
-    </linearGradient>
-    <radialGradient id="halo" cx="0.82" cy="0.46" r="0.5">
-      <stop offset="0" stop-color="#F0E4D0" stop-opacity="0.5"/>
-      <stop offset="1" stop-color="#FBF8F2" stop-opacity="0"/>
-    </radialGradient>
-    <linearGradient id="hair" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1200" y2="0">
+    <linearGradient id="rule" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1200" y2="0">
       <stop offset="0" stop-color="#B07C33"/>
-      <stop offset="0.5" stop-color="#8A94A2" stop-opacity="0.4"/>
-      <stop offset="1" stop-color="#8A94A2" stop-opacity="0"/>
+      <stop offset="0.35" stop-color="#B07C33" stop-opacity="0.6"/>
+      <stop offset="0.75" stop-color="#8A94A2" stop-opacity="0.26"/>
+      <stop offset="1" stop-color="#8A94A2" stop-opacity="0.14"/>
     </linearGradient>
-    <linearGradient id="rule" gradientUnits="userSpaceOnUse" x1="72" y1="0" x2="660" y2="0">
-      <stop offset="0" stop-color="#B07C33" stop-opacity="0.9"/>
-      <stop offset="0.5" stop-color="#8A94A2" stop-opacity="0.4"/>
-      <stop offset="1" stop-color="#8A94A2" stop-opacity="0"/>
-    </linearGradient>
-    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
-      <path d="M24 0H0V24" fill="none" stroke="#12161C" stroke-opacity="0.028" stroke-width="1"/>
-    </pattern>
   </defs>
 
-  <rect width="1200" height="340" fill="url(#paper)"/>
-  <rect width="1200" height="340" fill="url(#halo)"/>
-  <rect width="1200" height="340" fill="url(#grid)"/>
-  <rect x="0" y="0" width="1200" height="1.5" fill="url(#hair)"/>
+  <text x="0" y="50" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" letter-spacing="2.8" fill="#59636E">LEAN 4 · MATHLIB · RUST · PYTHON · TYPESCRIPT</text>
 
-  <g stroke-linecap="round" fill="none">
-    <rect x="742" y="128" width="386" height="124" fill="#12161C" fill-opacity="0.014"/>
+  <text x="1200" y="50" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" letter-spacing="2.8" fill="#59636E">GITHUB.COM/AURAFAMERCODE</text>
 
-    <line x1="742" y1="159" x2="1128" y2="159" stroke="#12161C" stroke-opacity="0.11" stroke-width="1"/>
-    <line x1="742" y1="190" x2="1128" y2="190" stroke="#12161C" stroke-opacity="0.11" stroke-width="1"/>
-    <line x1="742" y1="221" x2="1128" y2="221" stroke="#12161C" stroke-opacity="0.11" stroke-width="1"/>
+  <text x="-3" y="192" font-family="Georgia, 'Times New Roman', serif" font-size="132" letter-spacing="-2" fill="#1F2328">Kanish Patidar</text>
 
-    <line x1="742" y1="128" x2="1128" y2="128" stroke="#12161C" stroke-opacity="0.16" stroke-width="1"/>
-    <line x1="742" y1="252" x2="1128" y2="252" stroke="#12161C" stroke-opacity="0.2" stroke-width="1"/>
-    <line x1="742" y1="128" x2="742" y2="252" stroke="#12161C" stroke-opacity="0.2" stroke-width="1"/>
-    <line x1="1128" y1="128" x2="1128" y2="252" stroke="#12161C" stroke-opacity="0.16" stroke-width="1"/>
+  <text x="1" y="252" font-family="Georgia, 'Times New Roman', serif" font-size="38" font-style="italic" fill="#59636E">I build things that state their own error bars.</text>
 
-    <line x1="736" y1="159" x2="742" y2="159" stroke="#12161C" stroke-opacity="0.2" stroke-width="1"/>
-    <line x1="736" y1="190" x2="742" y2="190" stroke="#12161C" stroke-opacity="0.2" stroke-width="1"/>
-    <line x1="736" y1="221" x2="742" y2="221" stroke="#12161C" stroke-opacity="0.2" stroke-width="1"/>
-    <line x1="1128" y1="159" x2="1134" y2="159" stroke="#12161C" stroke-opacity="0.16" stroke-width="1"/>
-    <line x1="1128" y1="190" x2="1134" y2="190" stroke="#12161C" stroke-opacity="0.16" stroke-width="1"/>
-    <line x1="1128" y1="221" x2="1134" y2="221" stroke="#12161C" stroke-opacity="0.16" stroke-width="1"/>
-
-    <line x1="792" y1="196" x2="812" y2="196" stroke="#B07C33" stroke-opacity="0.95" stroke-width="1.8"/>
-    <line x1="772" y1="191" x2="772" y2="201" stroke="#B07C33" stroke-opacity="0.95" stroke-width="1.8"/>
-    <line x1="812" y1="191" x2="812" y2="201" stroke="#B07C33" stroke-opacity="0.95" stroke-width="1.8"/>
-
-    <line x1="849" y1="180" x2="875" y2="180" stroke="#78849A" stroke-opacity="0.85" stroke-width="1.6"/>
-    <line x1="849" y1="175" x2="849" y2="185" stroke="#78849A" stroke-opacity="0.85" stroke-width="1.6"/>
-    <line x1="875" y1="175" x2="875" y2="185" stroke="#78849A" stroke-opacity="0.85" stroke-width="1.6"/>
-
-    <line x1="908" y1="214" x2="956" y2="214" stroke="#78849A" stroke-opacity="0.85" stroke-width="1.6"/>
-    <line x1="908" y1="209" x2="908" y2="219" stroke="#78849A" stroke-opacity="0.85" stroke-width="1.6"/>
-    <line x1="956" y1="209" x2="956" y2="219" stroke="#78849A" stroke-opacity="0.85" stroke-width="1.6"/>
-
-    <line x1="991" y1="170" x2="1013" y2="170" stroke="#B07C33" stroke-opacity="0.95" stroke-width="1.8"/>
-    <line x1="991" y1="165" x2="991" y2="175" stroke="#B07C33" stroke-opacity="0.95" stroke-width="1.8"/>
-    <line x1="1013" y1="165" x2="1013" y2="175" stroke="#B07C33" stroke-opacity="0.95" stroke-width="1.8"/>
-
-    <line x1="1055" y1="188" x2="1089" y2="188" stroke="#78849A" stroke-opacity="0.85" stroke-width="1.6"/>
-    <line x1="1055" y1="183" x2="1055" y2="193" stroke="#78849A" stroke-opacity="0.85" stroke-width="1.6"/>
-    <line x1="1089" y1="183" x2="1089" y2="193" stroke="#78849A" stroke-opacity="0.85" stroke-width="1.6"/>
-
-    <line x1="792" y1="252" x2="792" y2="257" stroke="#12161C" stroke-opacity="0.2" stroke-width="1"/>
-    <line x1="862" y1="252" x2="862" y2="257" stroke="#12161C" stroke-opacity="0.2" stroke-width="1"/>
-    <line x1="932" y1="252" x2="932" y2="257" stroke="#12161C" stroke-opacity="0.2" stroke-width="1"/>
-    <line x1="1002" y1="252" x2="1002" y2="257" stroke="#12161C" stroke-opacity="0.2" stroke-width="1"/>
-    <line x1="1072" y1="252" x2="1072" y2="257" stroke="#12161C" stroke-opacity="0.2" stroke-width="1"/>
-  </g>
-
-  <circle cx="792" cy="196" r="4.2" fill="#B07C33"/>
-  <circle cx="862" cy="180" r="3.6" fill="#78849A"/>
-  <circle cx="932" cy="214" r="3.6" fill="#78849A"/>
-  <circle cx="1002" cy="170" r="4.2" fill="#B07C33"/>
-  <circle cx="1072" cy="188" r="3.6" fill="#78849A"/>
-
-  <text x="1128" y="286" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" letter-spacing="1.8" fill="#5F6A78">MEASURED, NOT CLAIMED</text>
-
-  <text x="72" y="64" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" letter-spacing="2" fill="#5F6A78">LEAN 4 · RUST · PYTHON · TYPESCRIPT</text>
-
-  <text x="72" y="162" font-family="Georgia, 'Times New Roman', serif" font-size="78" letter-spacing="-1.5" fill="#12161C">Kanish Patidar</text>
-
-  <text x="72" y="210" font-family="Georgia, 'Times New Roman', serif" font-size="26.5" font-style="italic" fill="#4B5666">I build things that state their own error bars.</text>
-
-  <line x1="72" y1="252" x2="660" y2="252" stroke="url(#rule)" stroke-width="1"/>
-
-  <text x="72" y="286" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" letter-spacing="1.4" fill="#5F6A78">github.com/AuraFamerCode</text>
+  <line x1="0" y1="286" x2="1200" y2="286" stroke="url(#rule)" stroke-width="1.5"/>
 </svg>
