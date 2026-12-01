@@ -58,7 +58,7 @@ Almost everything here is built with AI agents under my direction, and the READM
 
 ### Everything else
 
-Bounty entries built to spec inside a day (one-image world-news front pages, an ad page, a Roblox game, procedural food pictures, a tiny chess engine), a few small tools (`github-compatible-forge`, `merge2pay`, `tipster-ledger`, `mini-foundry`, `RISC-V`, `NIMIT`), and forks I keep alive (`flint`, `vorta`, `zenuml-core`, `cubrid-mcp-server`).
+Bounty entries built to spec inside a day (one-image world-news front pages, an ad page, a Roblox game, procedural food pictures, a tiny chess engine), a few small tools (github-compatible-forge, merge2pay, tipster-ledger, mini-foundry, RISC-V, NIMIT), and forks I keep alive (flint, vorta, zenuml-core, cubrid-mcp-server).
 
 ---
 
