@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="310" viewBox="0 0 1200 310" role="img" aria-label="Kanish Patidar — I build things that state their own error bars">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img" aria-label="Kanish Patidar — I build things that state their own error bars">
   <defs>
     <linearGradient id="rule" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1200" y2="0">
       <stop offset="0" stop-color="#E3BE86"/>
@@ -10,7 +10,7 @@
 
   <text x="0" y="50" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" letter-spacing="2.8" fill="#9198A1">LEAN 4 · MATHLIB · RUST · PYTHON · TYPESCRIPT</text>
 
-  <text x="1200" y="50" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" letter-spacing="2.8" fill="#9198A1">GITHUB.COM/AURAFAMERCODE</text>
+  <text x="1200" y="50" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" letter-spacing="2.8" fill="#9198A1">MEASURED, NOT CLAIMED</text>
 
   <text x="-3" y="192" font-family="Georgia, 'Times New Roman', serif" font-size="132" letter-spacing="-2" fill="#E6EDF3">Kanish Patidar</text>
 
