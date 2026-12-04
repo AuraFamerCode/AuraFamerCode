@@ -6,7 +6,7 @@
 </p>
 
 <p>
-  <b>8</b> Lean 4 repositories &nbsp;·&nbsp; <b>1,072</b> problem-bank rows triaged &nbsp;·&nbsp; <b>94.4%</b> match rate &nbsp;·&nbsp; <b>0 GPU</b>
+  <b>8</b> Lean 4 repositories &nbsp;·&nbsp; <b>1,072</b> problem-bank rows triaged &nbsp;·&nbsp; <b>94.4%</b> match rate &nbsp;·&nbsp; <b>1 ms</b> per function
 </p>
 
 ## Selected work
