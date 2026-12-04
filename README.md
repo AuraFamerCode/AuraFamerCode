@@ -1,12 +1,8 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-    <img src="assets/banner-light.svg" alt="Kanish Patidar — I build things that state their own error bars" width="100%">
+    <img src="assets/banner-light.svg" alt="Kanish Patidar — I build things that state their own error bars. 8 Lean 4 repositories, 1,072 problem-bank rows triaged, 94.4% match rate, 1 ms per function, 0 GPU" width="100%">
   </picture>
-</p>
-
-<p>
-  <b>8</b> Lean 4 repositories &nbsp;·&nbsp; <b>1,072</b> problem-bank rows triaged &nbsp;·&nbsp; <b>94.4%</b> match rate &nbsp;·&nbsp; <b>1 ms</b> per function
 </p>
 
 ## Selected work

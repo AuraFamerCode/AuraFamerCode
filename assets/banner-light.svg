@@ -1,19 +1,37 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img" aria-label="Kanish Patidar — I build things that state their own error bars">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="366" viewBox="0 0 1200 366" role="img" aria-label="Kanish Patidar — I build things that state their own error bars. 8 Lean 4 repositories, 1,072 problem-bank rows triaged, 94.4% match rate, 1 ms per function, 0 GPU">
   <defs>
-    <linearGradient id="rule" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="772" y2="0">
-      <stop offset="0" stop-color="#B07C33" stop-opacity="0.9"/>
-      <stop offset="0.85" stop-color="#B07C33" stop-opacity="0.65"/>
-      <stop offset="1" stop-color="#8A94A2" stop-opacity="0.2"/>
+    <linearGradient id="name" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="880" y2="0">
+      <stop offset="0" stop-color="#5B21B6"/>
+      <stop offset="0.5" stop-color="#1D4ED8"/>
+      <stop offset="1" stop-color="#0E7490"/>
     </linearGradient>
+    <linearGradient id="rule" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="772" y2="0">
+      <stop offset="0" stop-color="#1D4ED8" stop-opacity="0.6"/>
+      <stop offset="0.5" stop-color="#0E7490" stop-opacity="0.45"/>
+      <stop offset="0.88" stop-color="#8A94A2" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#8A94A2" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="aura" cx="0.3" cy="0.38" r="0.36">
+      <stop offset="0" stop-color="#C4B5FD" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
   </defs>
 
-  <text x="0" y="50" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" letter-spacing="2.8" fill="#59636E">LEAN 4 · MATHLIB · RUST · PYTHON · TYPESCRIPT</text>
+  <rect width="1200" height="366" fill="url(#aura)"/>
 
-  <text x="1200" y="50" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" letter-spacing="2.8" fill="#59636E">MEASURED, NOT CLAIMED</text>
+  <path d="M 741 34 C 742.4 40.6 742.4 40.6 749 42 C 742.4 43.4 742.4 43.4 741 50 C 739.6 43.4 739.6 43.4 733 42 C 739.6 40.6 739.6 40.6 741 34 Z" fill="#1D4ED8" fill-opacity="0.75"/>
 
-  <text x="-3" y="192" font-family="Georgia, 'Times New Roman', serif" font-size="132" letter-spacing="-2" fill="#1F2328">Kanish Patidar</text>
+  <text x="0" y="56" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="19" letter-spacing="2.2" fill="#5B5768">LEAN 4 · MATHLIB · RUST · PYTHON · TYPESCRIPT</text>
 
-  <text x="1" y="252" font-family="Georgia, 'Times New Roman', serif" font-size="38" font-style="italic" fill="#59636E">I build things that state their own error bars.</text>
+  <text x="1200" y="56" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="19" letter-spacing="2.2" fill="#5B5768">MEASURED, NOT CLAIMED</text>
 
-  <line x1="0" y1="286" x2="772" y2="286" stroke="url(#rule)" stroke-width="1.5"/>
+  <text x="-3" y="206" font-family="Georgia, 'Times New Roman', serif" font-size="132" letter-spacing="-2" fill="url(#name)">Kanish Patidar</text>
+
+  <text x="1" y="264" font-family="Georgia, 'Times New Roman', serif" font-size="38" font-style="italic" fill="#5B5A6B">I build things that state their own error bars.</text>
+
+  <line x1="0" y1="296" x2="772" y2="296" stroke="url(#rule)" stroke-width="1.5"/>
+
+  <text x="0" y="334" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17" letter-spacing="1.4" fill="#5B5768">8 REPOSITORIES · 1,072 ROWS TRIAGED · 94.4% MATCH · 1 MS/FUNCTION</text>
+
+  <text x="1200" y="334" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17" letter-spacing="1.4" fill="#5C596E">0 GPU</text>
 </svg>
