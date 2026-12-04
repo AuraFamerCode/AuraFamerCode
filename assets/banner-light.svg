@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img" aria-label="Kanish Patidar — I build things that state their own error bars">
   <defs>
-    <linearGradient id="rule" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1200" y2="0">
+    <linearGradient id="rule" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="772" y2="0">
       <stop offset="0" stop-color="#B07C33"/>
       <stop offset="0.35" stop-color="#B07C33" stop-opacity="0.6"/>
       <stop offset="0.75" stop-color="#8A94A2" stop-opacity="0.26"/>
@@ -16,5 +16,5 @@
 
   <text x="1" y="252" font-family="Georgia, 'Times New Roman', serif" font-size="38" font-style="italic" fill="#59636E">I build things that state their own error bars.</text>
 
-  <line x1="0" y1="286" x2="1200" y2="286" stroke="url(#rule)" stroke-width="1.5"/>
+  <line x1="0" y1="286" x2="772" y2="286" stroke="url(#rule)" stroke-width="1.5"/>
 </svg>

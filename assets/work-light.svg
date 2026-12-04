@@ -2,33 +2,33 @@
   <g>
     <rect x="0" y="0" width="266" height="270" rx="6" fill="none" stroke="#D1D9E0" stroke-width="1"/>
     <line x1="16" y1="22" x2="52" y2="22" stroke="#9A6420" stroke-width="2.5"/>
-    <text x="16" y="56" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="1" fill="#59636E">MEMORY SAFETY · 1 MS</text>
+    <text x="16" y="56" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="0.8" fill="#59636E">DEVIGN · HELD-OUT SPLIT</text>
     <text x="16" y="94" font-family="Georgia, 'Times New Roman', serif" font-size="18" fill="#1F2328">vulnlens</text>
     <text x="16" y="130" font-family="Helvetica Neue, Arial, sans-serif" font-size="14" fill="#59636E">C/C++ memory-safety review</text>
     <text x="16" y="151" font-family="Helvetica Neue, Arial, sans-serif" font-size="14" fill="#59636E">in the browser at 1 ms per</text>
-    <text x="16" y="172" font-family="Helvetica Neue, Arial, sans-serif" font-size="14" fill="#59636E">function; no code leaves it.</text>
+    <text x="16" y="172" font-family="Helvetica Neue, Arial, sans-serif" font-size="14" fill="#59636E">function.</text>
     <text x="16" y="208" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" fill="#9A6420">63.65% · 0.704 ROC-AUC</text>
-    <text x="16" y="230" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" fill="#59636E">CodeBERT: 62.08% + GPU</text>
+    <text x="16" y="230" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" fill="#59636E">vs CodeBERT 62.08% + GPU</text>
   </g>
   <g>
     <rect x="284" y="0" width="266" height="270" rx="6" fill="none" stroke="#D1D9E0" stroke-width="1"/>
     <line x1="300" y1="22" x2="336" y2="22" stroke="#9A6420" stroke-width="2.5"/>
-    <text x="300" y="56" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="1" fill="#59636E">ERDŐS #1217 · LEAN 4</text>
+    <text x="300" y="56" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="0.8" fill="#59636E">INDEPENDENT VERIFICATION</text>
     <text x="300" y="94" font-family="Georgia, 'Times New Roman', serif" font-size="18" fill="#1F2328">jsp-001022-verification</text>
     <text x="300" y="130" font-family="Helvetica Neue, Arial, sans-serif" font-size="14" fill="#59636E">Another team's Lean 4 proof</text>
-    <text x="300" y="151" font-family="Helvetica Neue, Arial, sans-serif" font-size="14" fill="#59636E">of Erdős #1217, rebuilt from</text>
-    <text x="300" y="172" font-family="Helvetica Neue, Arial, sans-serif" font-size="14" fill="#59636E">its source, axiom-audited.</text>
-    <text x="300" y="208" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" fill="#9A6420">rebuilt at commit a303f6b</text>
+    <text x="300" y="151" font-family="Helvetica Neue, Arial, sans-serif" font-size="14" fill="#59636E">of Erdős #1217, rebuilt and</text>
+    <text x="300" y="172" font-family="Helvetica Neue, Arial, sans-serif" font-size="14" fill="#59636E">re-verified from source.</text>
+    <text x="300" y="208" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" fill="#9A6420">commit a303f6b</text>
     <text x="300" y="230" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" fill="#59636E">axiom audit + lean-verify run</text>
   </g>
   <g>
     <rect x="568" y="0" width="266" height="270" rx="6" fill="none" stroke="#D1D9E0" stroke-width="1"/>
     <line x1="584" y1="22" x2="620" y2="22" stroke="#9A6420" stroke-width="2.5"/>
-    <text x="584" y="56" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="1" fill="#59636E">SYSTEMS · FROM SCRATCH</text>
+    <text x="584" y="56" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="0.8" fill="#59636E">READABLE SYSTEMS</text>
     <text x="584" y="94" font-family="Georgia, 'Times New Roman', serif" font-size="18" fill="#1F2328">gpt2-rust</text>
-    <text x="584" y="130" font-family="Helvetica Neue, Arial, sans-serif" font-size="14" fill="#59636E">GPT-2 in plain Rust:</text>
-    <text x="584" y="151" font-family="Helvetica Neue, Arial, sans-serif" font-size="14" fill="#59636E">hand-rolled BPE, safetensors,</text>
-    <text x="584" y="172" font-family="Helvetica Neue, Arial, sans-serif" font-size="14" fill="#59636E">KV cache, no ML framework.</text>
+    <text x="584" y="130" font-family="Helvetica Neue, Arial, sans-serif" font-size="14" fill="#59636E">GPT-2 in plain Rust,</text>
+    <text x="584" y="151" font-family="Helvetica Neue, Arial, sans-serif" font-size="14" fill="#59636E">written to be read line</text>
+    <text x="584" y="172" font-family="Helvetica Neue, Arial, sans-serif" font-size="14" fill="#59636E">by line.</text>
     <text x="584" y="208" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" fill="#9A6420">0 ML frameworks</text>
     <text x="584" y="230" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" fill="#59636E">BPE · safetensors · KV cache</text>
   </g>
