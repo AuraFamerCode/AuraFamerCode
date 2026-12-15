@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-    <img src="assets/banner-light.svg" alt="Kanish Patidar — I build things that state their own error bars. 8 Lean 4 repositories, 1,072 problem-bank rows triaged, 94.4% match rate, 1 ms per function, 0 GPU" width="100%">
+    <img src="assets/banner-light.svg" alt="Kanish Patidar — I build things that state their own error bars. 1,072 problem-bank rows triaged, 94.4% match rate, 1 ms per function, 0 GPU" width="100%">
   </picture>
 </p>
 
@@ -37,13 +37,11 @@ Almost everything here is built with AI agents under my direction, and the READM
 
 - **[erdos-prize-reports](https://github.com/AuraFamerCode/erdos-prize-reports)** — reproducible computational checks for Erdős 647 and 7, which decide whether a row is worth formalising at all.
 - **[open-math-agents](https://github.com/AuraFamerCode/open-math-agents)** — a registry of open problems and AI-solved problems, for multi-agent research.
-- **[pequalnp-proofs](https://github.com/AuraFamerCode/pequalnp-proofs)** — Lean 4 proofs from the public P vs NP attempt, with the gaps kept as open issues.
 - **[dep-graveyard](https://github.com/AuraFamerCode/dep-graveyard)** — finds the dead and dying packages a project still depends on, with epitaphs from a local Gemma. The model writes prose and never decides a fact; every successor it suggests is vetted, which caught three that would have installed a squatter.
 - **[aegis-immune](https://github.com/AuraFamerCode/aegis-immune)** — a single-host integrity monitor where every change needs explicit authorisation, with a synthetic evaluation benchmark rather than a demo GIF.
 - **[RazerGuard](https://github.com/AuraFamerCode/RazerGuard)** — a fraud-signal engine for Indian payments (UPI, Razorpay, RBI limits). Its README prints the baseline it loses to and the bug it shipped in 0.9.0.
 - **[ReconX](https://github.com/AuraFamerCode/ReconX)** — three-source financial reconciliation: 94.4% match rate, 0.00% false-match rate, an exception list instead of a forced 100%.
 - **[token-radar](https://github.com/AuraFamerCode/token-radar)** — ranks 226 pre-token protocols by the multiples their own category already trades at.
-- **[liftoff-token-radar](https://github.com/AuraFamerCode/liftoff-token-radar)** — the same question where a category's peer set is too thin for a plain median.
 - **[AlphaCN](https://github.com/AuraFamerCode/AlphaCN)** — a local-first component catalog and AI skill studio.
 
 ### Everything else
@@ -54,5 +52,5 @@ Bounty entries built to spec inside a day (one-image world-news front pages, an 
 
 <p align="center">
   <sub>Every repository here is readable without a private dependency or a hidden step, and each one lists its own limits before you ask.<br/>
-  Open an issue or a pull request anywhere — the gaps in <a href="https://github.com/AuraFamerCode/pequalnp-proofs">pequalnp-proofs</a> are a good place to start.</sub>
+  Open an issue or a pull request anywhere — <a href="https://github.com/AuraFamerCode/jsp-001022-verification">jsp-001022-verification</a> is the shortest way to see how I check work.</sub>
 </p>
