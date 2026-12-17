@@ -15,7 +15,7 @@
 </p>
 
 <p>
-  <a href="https://github.com/AuraFamerCode?tab=repositories">All public repositories →</a>
+  <sub><a href="https://github.com/AuraFamerCode/oeis-open-problems">oeis-open-problems</a> &nbsp;·&nbsp; <a href="https://github.com/AuraFamerCode/open-math-agents">open-math-agents</a> &nbsp;·&nbsp; <a href="https://github.com/AuraFamerCode/vulnlens">vulnlens</a> &nbsp;·&nbsp; <a href="https://github.com/AuraFamerCode?tab=repositories">all repositories →</a></sub>
 </p>
 
 ## Currently
