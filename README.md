@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-    <img src="assets/banner-light.svg" alt="Kanish Patidar — I build things that state their own error bars. 1,072 problem-bank rows triaged, 94.4% match rate, 1 ms per function, 0 GPU" width="100%">
+    <img src="assets/banner-light.svg" alt="Kanish Patidar — I build things that state their own error bars. 1 OEIS question disproved, 11 failed refutations, 52,983 open problems" width="100%">
   </picture>
 </p>
 
@@ -10,7 +10,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/work-dark.svg">
-    <img src="assets/work-light.svg" alt="Three projects. vulnlens: C/C++ memory-safety review in the browser at 1 ms per function, 63.65% and 0.704 ROC-AUC on Devign's held-out split, against CodeBERT's 62.08% on a GPU. jsp-001022-verification: another team's Lean 4 proof of Erdős #1217, rebuilt at commit a303f6b, axiom-audited and run through lean-verify. gpt2-rust: GPT-2 in plain Rust, hand-rolled BPE, safetensors loader, KV cache, zero ML frameworks." width="100%">
+    <img src="assets/work-light.svg" alt="Three projects. oeis-open-problems: OEIS A114216 asks whether a(33900) is the last term equal to 1; a(78,493,252) = 1, so the answer is no. Computed to n ≤ 100,089,871 with two independent sieves and an independent Lehmer prime count; the same repository shows A238281's formalised 'moreover' clause is false at n = 14 and 286. open-math-agents: 54,956 problems as Lean 4 targets, 52,983 of them open and 1,952 already stated in Lean 4; every proof is compiled against its pinned statement and its axioms audited. vulnlens: C/C++ memory-safety review in the browser at 1 ms per function, 63.65% and 0.704 ROC-AUC on Devign's held-out split against CodeBERT's 62.08% on a GPU, with intervals that overlap." width="100%">
   </picture>
 </p>
 
@@ -20,9 +20,9 @@
 
 ## Currently
 
+- **OEIS questions by computation**, one question at a time — a counterexample is an explicit object and a failed refutation is a range. One disproof so far (A114216), eleven questions unrefuted.
+- **Open Math Agents**, where proofs of open problems compile against pinned Lean 4 statements and are axiom-audited; an accepted proof of an `open` problem is labelled for human review, never auto-merged.
 - **Erdős problems in Lean 4**, one repository per problem — statement, then lemmas, then the argument. Private while a proof is in flight.
-- **Grading problem-bank rows** for what is already solved, already formalised elsewhere, and what still needs someone to read it.
-- **A GPT-2 from scratch in Rust**, on the principle that a model you cannot read is a model you cannot check.
 
 ## How I work
 
@@ -36,17 +36,19 @@ Almost everything here is built with AI agents under my direction, and the READM
 ## More work
 
 - **[erdos-prize-reports](https://github.com/AuraFamerCode/erdos-prize-reports)** — reproducible computational checks for Erdős 647 and 7, which decide whether a row is worth formalising at all.
-- **[open-math-agents](https://github.com/AuraFamerCode/open-math-agents)** — a registry of open problems and AI-solved problems, for multi-agent research.
-- **[dep-graveyard](https://github.com/AuraFamerCode/dep-graveyard)** — finds the dead and dying packages a project still depends on, with epitaphs from a local Gemma. The model writes prose and never decides a fact; every successor it suggests is vetted, which caught three that would have installed a squatter.
+- **[circuit-copilot](https://github.com/AuraFamerCode/circuit-copilot)** — Numi, an offline electrical design workbench: LED sizing, a loaded divider, exact RC transients and a nodal solver with Shockley diode models. No backend or key.
+- **[gpt2-rust](https://github.com/AuraFamerCode/gpt2-rust)** — GPT-2 from scratch in plain Rust: hand-rolled BPE tokenizer, safetensors loader, KV cache, no ML framework.
+- **[jsp-001022-verification](https://github.com/AuraFamerCode/jsp-001022-verification)** — another team's Lean 4 proof of Erdős #1217, rebuilt from its commit, axiom-audited and re-verified.
 - **[aegis-immune](https://github.com/AuraFamerCode/aegis-immune)** — a single-host integrity monitor where every change needs explicit authorisation, with a synthetic evaluation benchmark rather than a demo GIF.
 - **[RazerGuard](https://github.com/AuraFamerCode/RazerGuard)** — a fraud-signal engine for Indian payments (UPI, Razorpay, RBI limits). Its README prints the baseline it loses to and the bug it shipped in 0.9.0.
 - **[ReconX](https://github.com/AuraFamerCode/ReconX)** — three-source financial reconciliation: 94.4% match rate, 0.00% false-match rate, an exception list instead of a forced 100%.
+- **[dep-graveyard](https://github.com/AuraFamerCode/dep-graveyard)** — finds the dead and dying packages a project still depends on, with epitaphs from a local Gemma. The model writes prose and never decides a fact; every successor it suggests is vetted, which caught three that would have installed a squatter.
 - **[token-radar](https://github.com/AuraFamerCode/token-radar)** — ranks 226 pre-token protocols by the multiples their own category already trades at.
 - **[AlphaCN](https://github.com/AuraFamerCode/AlphaCN)** — a local-first component catalog and AI skill studio.
 
 ### Everything else
 
-Bounty entries built to spec inside a day (one-image world-news front pages, an ad page, a Roblox game, procedural food pictures, a tiny chess engine), a few small tools (github-compatible-forge, merge2pay, tipster-ledger, mini-foundry, RISC-V, NIMIT), and forks I keep alive (flint, vorta, zenuml-core, cubrid-mcp-server).
+Bounty entries built to spec inside a day (one-image world-news front pages, an ad page, a Roblox game, procedural food pictures, a tiny chess engine), a few small tools (kept-agent-python, github-compatible-forge, merge2pay, tipster-ledger, mini-foundry, RISC-V, NIMIT), and forks I keep alive (flint, vorta, zenuml-core, cubrid-mcp-server).
 
 ---
 
