@@ -26,7 +26,7 @@
 
 ## How I work
 
-Almost everything here is built with AI agents under my direction, and the READMEs say so plainly. What I keep for myself is the verification layer.
+What I care about is the verification layer — the difference between a repository that claims something and one that shows you how it was checked.
 
 - **A statement before a proof.** Definitions, then the statement, then the lemmas, then the argument.
 - **A rebuild before a claim.** Cloned, rebuilt, axiom-audited, re-verified. Never taken at its word.
@@ -42,9 +42,9 @@ Almost everything here is built with AI agents under my direction, and the READM
 - **[aegis-immune](https://github.com/AuraFamerCode/aegis-immune)** — a single-host integrity monitor where every change needs explicit authorisation, with a synthetic evaluation benchmark rather than a demo GIF.
 - **[RazerGuard](https://github.com/AuraFamerCode/RazerGuard)** — a fraud-signal engine for Indian payments (UPI, Razorpay, RBI limits). Its README prints the baseline it loses to and the bug it shipped in 0.9.0.
 - **[ReconX](https://github.com/AuraFamerCode/ReconX)** — three-source financial reconciliation: 94.4% match rate, 0.00% false-match rate, an exception list instead of a forced 100%.
-- **[dep-graveyard](https://github.com/AuraFamerCode/dep-graveyard)** — finds the dead and dying packages a project still depends on, with epitaphs from a local Gemma. The model writes prose and never decides a fact; every successor it suggests is vetted, which caught three that would have installed a squatter.
+- **[dep-graveyard](https://github.com/AuraFamerCode/dep-graveyard)** — finds the dead and dying packages a project still depends on, with epitaphs written locally. Prose never decides a fact: every successor it suggests is vetted, which caught three that would have installed a squatter.
 - **[token-radar](https://github.com/AuraFamerCode/token-radar)** — ranks 226 pre-token protocols by the multiples their own category already trades at.
-- **[AlphaCN](https://github.com/AuraFamerCode/AlphaCN)** — a local-first component catalog and AI skill studio.
+- **[AlphaCN](https://github.com/AuraFamerCode/AlphaCN)** — a local-first component catalog and skill studio, with optional serverless generation.
 
 ### Everything else
 
