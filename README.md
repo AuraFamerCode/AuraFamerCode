@@ -1,58 +1,50 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-    <img src="assets/banner-light.svg" alt="Kanish Patidar — I build things that state their own error bars. 1 OEIS question disproved, 11 failed refutations, 52,983 open problems" width="100%">
+    <img src="assets/banner-light.svg" alt="Kanish Patidar — I build things that state their own error bars. 1 OEIS question disproved, 11 attacked and not refuted, 52,983 open problems" width="100%">
   </picture>
 </p>
 
 ## Selected work
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/work-dark.svg">
-    <img src="assets/work-light.svg" alt="Three projects. oeis-open-problems: OEIS A114216 asks whether a(33900) is the last term equal to 1; a(78,493,252) = 1, so the answer is no. Computed to n ≤ 100,089,871 with two independent sieves and an independent Lehmer prime count; the same repository shows A238281's formalised 'moreover' clause is false at n = 14 and 286. open-math-agents: 54,956 problems as Lean 4 targets, 52,983 of them open and 1,952 already stated in Lean 4; every proof is compiled against its pinned statement and its axioms audited. vulnlens: C/C++ memory-safety review in the browser at 1 ms per function, 63.65% and 0.704 ROC-AUC on Devign's held-out split against CodeBERT's 62.08% on a GPU, with intervals that overlap." width="100%">
-  </picture>
+  <a href="https://github.com/AuraFamerCode/oeis-open-problems"><img src="assets/card-oeis.svg" alt="oeis-open-problems — a(78,493,252) = 1 shows the open question for OEIS A114216 is false; checked to n ≤ 100,089,871 with two independent sieves and an independent Lehmer prime count" width="278"></a>
+  <a href="https://github.com/AuraFamerCode/open-math-agents"><img src="assets/card-openmath.svg" alt="open-math-agents — 54,956 problems as Lean 4 targets, 52,983 of them open; 1,952 already stated in Lean 4 and 1,973 solved results still lacking a machine-checked proof" width="278"></a>
+  <a href="https://github.com/AuraFamerCode/vulnlens"><img src="assets/card-vulnlens.svg" alt="vulnlens — C/C++ memory-safety review in the browser at 1 ms per function on a CPU; 63.65% accuracy and 0.704 ROC-AUC on Devign's held-out split against CodeBERT's 62.08% on a GPU, with confidence intervals that overlap" width="278"></a>
 </p>
 
-<p>
-  <sub><a href="https://github.com/AuraFamerCode/oeis-open-problems">oeis-open-problems</a> &nbsp;·&nbsp; <a href="https://github.com/AuraFamerCode/open-math-agents">open-math-agents</a> &nbsp;·&nbsp; <a href="https://github.com/AuraFamerCode/vulnlens">vulnlens</a> &nbsp;·&nbsp; <a href="https://github.com/AuraFamerCode?tab=repositories">all repositories →</a></sub>
-</p>
+## Now
 
-## Currently
-
-- **OEIS questions by computation**, one question at a time — a counterexample is an explicit object and a failed refutation is a range. One disproof so far (A114216), eleven questions unrefuted.
-- **Open Math Agents**, where proofs of open problems compile against pinned Lean 4 statements and are axiom-audited; an accepted proof of an `open` problem is labelled for human review, never auto-merged.
-- **Erdős problems in Lean 4**, one repository per problem — statement, then lemmas, then the argument. Private while a proof is in flight.
+- **Erdős problems, formalised in Lean 4** — one repository per problem: statement, lemmas, then the argument.
+- **Open Math Agents** — proofs of open problems, compiled against pinned Lean 4 statements and axiom-audited before merge.
+- **OEIS questions, attacked by computation** — a counterexample is an explicit object; a refutation attempt is a finite range.
 
 ## How I work
 
-What I care about is the verification layer — the difference between a repository that claims something and one that shows you how it was checked.
+I care most about the part that decides whether a result stands: how it was checked, and what would falsify it.
 
-- **A statement before a proof.** Definitions, then the statement, then the lemmas, then the argument.
-- **A rebuild before a claim.** Cloned, rebuilt, axiom-audited, re-verified. Never taken at its word.
-- **A held-out split before a number.** Tuned on validation, the test split touched once, intervals printed.
-- **A failure-mode section next to the result.** The baseline the project loses to, the bug it shipped, the cases it declines to guess.
+- **I write the statement before the proof.** Definitions, then the statement, then the lemmas, then the argument.
+- **I rebuild before I trust.** Another team's proof is cloned, rebuilt, axiom-audited and re-verified, never taken at its word.
+- **I fix the split before I quote a number.** Tuned on validation, the test split touched once, intervals printed.
+- **I write the failure mode down.** The baseline it loses to, the bug it fixed, and the cases outside its range.
 
-## More work
+## Also
 
-- **[erdos-prize-reports](https://github.com/AuraFamerCode/erdos-prize-reports)** — reproducible computational checks for Erdős 647 and 7, which decide whether a row is worth formalising at all.
-- **[circuit-copilot](https://github.com/AuraFamerCode/circuit-copilot)** — Numi, an offline electrical design workbench: LED sizing, a loaded divider, exact RC transients and a nodal solver with Shockley diode models. No backend or key.
-- **[gpt2-rust](https://github.com/AuraFamerCode/gpt2-rust)** — GPT-2 from scratch in plain Rust: hand-rolled BPE tokenizer, safetensors loader, KV cache, no ML framework.
+- **[erdos-prize-reports](https://github.com/AuraFamerCode/erdos-prize-reports)** — reproducible computational checks for Erdős #647 and #7, which decide whether a problem is worth formalising at all.
+- **[circuit-copilot](https://github.com/AuraFamerCode/circuit-copilot)** — Numi, an offline electrical design workbench: LED sizing, loaded voltage dividers, exact RC transients and a nodal solver with Shockley diode models. It runs with no backend and no key.
+- **[gpt2-rust](https://github.com/AuraFamerCode/gpt2-rust)** — GPT-2 from scratch in plain Rust: a hand-rolled BPE tokenizer, a safetensors loader and a KV cache, with no ML framework.
 - **[jsp-001022-verification](https://github.com/AuraFamerCode/jsp-001022-verification)** — another team's Lean 4 proof of Erdős #1217, rebuilt from its commit, axiom-audited and re-verified.
-- **[aegis-immune](https://github.com/AuraFamerCode/aegis-immune)** — a single-host integrity monitor where every change needs explicit authorisation, with a synthetic evaluation benchmark rather than a demo GIF.
-- **[RazerGuard](https://github.com/AuraFamerCode/RazerGuard)** — a fraud-signal engine for Indian payments (UPI, Razorpay, RBI limits). Its README prints the baseline it loses to and the bug it shipped in 0.9.0.
-- **[ReconX](https://github.com/AuraFamerCode/ReconX)** — three-source financial reconciliation: 94.4% match rate, 0.00% false-match rate, an exception list instead of a forced 100%.
-- **[dep-graveyard](https://github.com/AuraFamerCode/dep-graveyard)** — finds the dead and dying packages a project still depends on, with epitaphs written locally. Prose never decides a fact: every successor it suggests is vetted, which caught three that would have installed a squatter.
+- **[aegis-immune](https://github.com/AuraFamerCode/aegis-immune)** — a single-host integrity monitor where every change needs explicit authorisation, shipped with a synthetic evaluation benchmark.
+- **[RazerGuard](https://github.com/AuraFamerCode/RazerGuard)** — a fraud-signal engine for Indian payments such as UPI and Razorpay; its README shows the baseline it loses to and a bug fixed in 0.9.0.
+- **[ReconX](https://github.com/AuraFamerCode/ReconX)** — three-source financial reconciliation: 94.4% of transactions matched with no false match, and an exception list instead of a forced 100%.
+- **[dep-graveyard](https://github.com/AuraFamerCode/dep-graveyard)** — finds the dead and dying packages a project still depends on, with epitaphs written locally. Every successor it suggests is vetted, which caught three that would have installed a squatter.
 - **[token-radar](https://github.com/AuraFamerCode/token-radar)** — ranks 226 pre-token protocols by the multiples their own category already trades at.
 - **[AlphaCN](https://github.com/AuraFamerCode/AlphaCN)** — a local-first component catalog and skill studio, with optional serverless generation.
 
 ### Everything else
 
-Bounty entries built to spec inside a day (one-image world-news front pages, an ad page, a Roblox game, procedural food pictures, a tiny chess engine), a few small tools (kept-agent-python, github-compatible-forge, merge2pay, tipster-ledger, mini-foundry, RISC-V, NIMIT), and forks I keep alive (flint, vorta, zenuml-core, cubrid-mcp-server).
+Bounty entries built to spec in a day (one-image world-news front pages, an ad page, a Roblox game, procedural food pictures, a tiny chess engine), a few small tools (kept-agent-python, github-compatible-forge, merge2pay, tipster-ledger, mini-foundry, NIMIT, NIMIT_v2), a RISC-V page, and forks I keep alive (flint, vorta, zenuml-core, cubrid-mcp-server).
 
 ---
 
-<p align="center">
-  <sub>Every repository here is readable without a private dependency or a hidden step, and each one lists its own limits before you ask.<br/>
-  Open an issue or a pull request anywhere — <a href="https://github.com/AuraFamerCode/jsp-001022-verification">jsp-001022-verification</a> is the shortest way to see how I check work.</sub>
-</p>
+Private repositories stay private while a proof is in flight. Everything public here states what it measures and where it stops; issues and pull requests are welcome on any repository.
