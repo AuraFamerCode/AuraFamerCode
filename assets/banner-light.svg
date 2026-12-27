@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="350" viewBox="0 0 1000 350" role="img" aria-label="Kanish Patidar — I build things that state their own error bars. 1 OEIS question disproved, 11 attacked and not refuted, 52,983 open problems">
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300" role="img" aria-label="Kanish Patidar — small tools and scripts, checked where I can.">
   <defs>
     <linearGradient id="name" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="890" y2="0">
       <stop offset="0" stop-color="#5B21B6"/>
@@ -7,15 +7,11 @@
     </linearGradient>
   </defs>
 
-  <text x="0" y="54" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="19" letter-spacing="2.2" fill="#5B5768">LEAN 4 · C · RUST · PYTHON · TYPESCRIPT</text>
+  <text x="0" y="56" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="19" letter-spacing="2.2" fill="#5B5768">LEAN 4 · C · RUST · PYTHON · TYPESCRIPT</text>
 
-  <text x="1000" y="54" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="19" letter-spacing="2.2" fill="#5B5768">MEASURED, NOT CLAIMED</text>
+  <text x="1000" y="56" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="19" letter-spacing="2.2" fill="#5B5768">GITHUB.COM/AURAFAMERCODE</text>
 
-  <text x="0" y="200" font-family="Georgia, 'Times New Roman', serif" font-size="132" letter-spacing="-2" fill="url(#name)">Kanish Patidar</text>
+  <text x="0" y="196" font-family="Georgia, 'Times New Roman', serif" font-size="132" letter-spacing="-2" fill="url(#name)">Kanish Patidar</text>
 
-  <text x="1" y="258" font-family="Georgia, 'Times New Roman', serif" font-size="38" font-style="italic" fill="#5B5A6B">I build things that state their own error bars.</text>
-
-  <text x="0" y="322" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17" letter-spacing="1.4" fill="#5B5768">1 OEIS QUESTION DISPROVED · 11 ATTACKED, NONE REFUTED</text>
-
-  <text x="1000" y="322" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17" letter-spacing="1.4" fill="#5B5768">52,983 OPEN PROBLEMS</text>
+  <text x="1" y="254" font-family="Georgia, 'Times New Roman', serif" font-size="38" font-style="italic" fill="#5B5A6B">Small tools and scripts, checked where I can.</text>
 </svg>
