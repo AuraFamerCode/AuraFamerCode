@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300" role="img" aria-label="Kanish Patidar — small tools and scripts, checked where I can.">
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300" role="img" aria-label="Kanish Patidar — I build small, self-contained tools.">
   <defs>
     <linearGradient id="name" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="890" y2="0">
       <stop offset="0" stop-color="#FFE7B8"/>
@@ -7,11 +7,11 @@
     </linearGradient>
   </defs>
 
-  <text x="0" y="56" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="19" letter-spacing="2.2" fill="#A39CC0">LEAN 4 · C · RUST · PYTHON · TYPESCRIPT</text>
+  <text x="0" y="56" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="19" letter-spacing="2.2" fill="#A39CC0">PYTHON · TYPESCRIPT · RUST · C · LEAN 4</text>
 
   <text x="1000" y="56" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="19" letter-spacing="2.2" fill="#A39CC0">GITHUB.COM/AURAFAMERCODE</text>
 
   <text x="0" y="196" font-family="Georgia, 'Times New Roman', serif" font-size="132" letter-spacing="-2" fill="url(#name)">Kanish Patidar</text>
 
-  <text x="1" y="254" font-family="Georgia, 'Times New Roman', serif" font-size="38" font-style="italic" fill="#B9B2CE">Small tools and scripts, checked where I can.</text>
+  <text x="1" y="254" font-family="Georgia, 'Times New Roman', serif" font-size="38" font-style="italic" fill="#B9B2CE">I build small, self-contained tools.</text>
 </svg>
